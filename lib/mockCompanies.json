@@ -1,0 +1,72 @@
+[
+	{
+		"id": "c1",
+		"name": "Alpha AI",
+		"website": "https://alphaai.com",
+		"description": "AI-powered analytics for enterprise data.",
+		"sector": "AI",
+		"tags": ["analytics", "enterprise", "SaaS"],
+		"stage": "Series A",
+		"location": "San Francisco, CA",
+		"foundedYear": 2021,
+		"employees": 35,
+		"signals": ["hiring", "remote-friendly"],
+		"lastEnrichedAt": "2026-02-19T10:00:00Z"
+	},
+	{
+		"id": "c2",
+		"name": "Beta Cloud",
+		"website": "https://betacloud.io",
+		"description": "Cloud infrastructure for modern apps.",
+		"sector": "Cloud",
+		"tags": ["infrastructure", "devops", "platform"],
+		"stage": "Seed",
+		"location": "Austin, TX",
+		"foundedYear": 2023,
+		"employees": 12,
+		"signals": ["open-source", "hiring"],
+		"lastEnrichedAt": "2026-02-18T15:30:00Z"
+	},
+	{
+		"id": "c3",
+		"name": "Gamma Health",
+		"website": "https://gammahealth.com",
+		"description": "Digital health platform for remote care.",
+		"sector": "HealthTech",
+		"tags": ["health", "remote-care", "platform"],
+		"stage": "Series B",
+		"location": "New York, NY",
+		"foundedYear": 2020,
+		"employees": 60,
+		"signals": ["remote-friendly"],
+		"lastEnrichedAt": "2026-02-17T09:45:00Z"
+	},
+	{
+		"id": "c4",
+		"name": "Delta Fintech",
+		"website": "https://deltafintech.com",
+		"description": "Fintech SaaS for small businesses.",
+		"sector": "Fintech",
+		"tags": ["fintech", "SaaS", "SMB"],
+		"stage": "Growth",
+		"location": "London, UK",
+		"foundedYear": 2019,
+		"employees": 120,
+		"signals": ["hiring"],
+		"lastEnrichedAt": "2026-02-16T13:20:00Z"
+	},
+	{
+		"id": "c5",
+		"name": "Epsilon Robotics",
+		"website": "https://epsilonrobotics.com",
+		"description": "Robotics automation for manufacturing.",
+		"sector": "Robotics",
+		"tags": ["automation", "manufacturing", "hardware"],
+		"stage": "Series A",
+		"location": "Berlin, Germany",
+		"foundedYear": 2022,
+		"employees": 22,
+		"signals": ["open-source"],
+		"lastEnrichedAt": "2026-02-15T11:10:00Z"
+	}
+]

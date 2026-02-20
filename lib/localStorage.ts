@@ -1,0 +1,2 @@
+// LocalStorage utility placeholder
+export { };

@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom transitions and polish */
+.transition-colors {
+	transition-property: background-color, border-color, color, fill, stroke;
+	transition-duration: 300ms;
+}
+
+/* Use animate-fade and animate-shake as Tailwind classes directly in your JSX, not with @apply here. */
+
+body {
+	@apply bg-surface text-gray-900 dark:bg-surface-dark dark:text-gray-100 font-sans transition-colors duration-300;
+}
